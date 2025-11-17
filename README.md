@@ -47,7 +47,7 @@ The file is updated automatically after every change.
 # ▶️ How To Run
 
 Clone the repository
-git clone https://github.com/your-username/ExpenseTracker.git
+git clone https://github.com/Prince-Singh-Dev/Expense_Tracker-Python-Console-Application.git
 
 Navigate to the folder
 cd ExpenseTracker
