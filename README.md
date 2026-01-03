@@ -3,7 +3,7 @@
 A simple and lightweight Python project that helps users track their daily expenses.
 This console-based application allows adding expenses, viewing reports, calculating totals, and storing all data using file handling...
 
-# 🚀 Features
+# 🚀 Features ...
 
 Add new expenses with:
       Category
